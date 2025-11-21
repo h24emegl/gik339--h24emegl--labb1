@@ -1,4 +1,4 @@
-/*UPPGIFT 2
+/*UPPGIFT 2 
 
 
 Anrop innan blocket:
@@ -196,9 +196,9 @@ Om vi ändrar variabeln i funktionen så fungerar det och det nya namnet skrivs 
 att parametern name i funktionen ändras till det nya värdet på name.
 
 4.
-Parametrar är värden inom parentes som använd i exempelvis en funktion.
+Parametrar är värden inom parentes som skickar in värden till en funktion.
 
-En variabel är namnet på ett värdet och den kan deklareras med "var", "let" eller "const".
+En variabel är namnet på referensen till värdet och den kan deklareras med "var", "let" eller "const".
 
 Ett argument är ett värde inom paranteser som vi kan skicka med in i en funktion.
 
